@@ -1,8 +1,8 @@
 <?php
 class Database {
-    private string $host = 'localhost';
-    private string $database = 'rice_grain_dryer';
-    private string $username = 'root';
+    private string $host = 'cmxi6goj31w0401o1nh2r0eq5-addon-mysql';
+    private string $database = 'ethiodeploy';
+    private string $username = 'ethiodeploy';
     private string $password = '';
 
     public function connect(): PDO {
