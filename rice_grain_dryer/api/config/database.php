@@ -11,10 +11,10 @@ class Database {
     }
 
     public function settings(): array {
-        $host = $this->env(['DB_HOST', 'MYSQL_HOST', 'MYSQLHOST'], 'localhost');
+        $host = $this->env(['DB_HOST', 'MYSQL_HOST', 'MYSQLHOST'], 'cmxi6goj31w0401o1nh2r0eq5-addon-mysql');
         $port = $this->env(['DB_PORT', 'MYSQL_PORT', 'MYSQLPORT'], '3306');
-        $name = $this->env(['DB_NAME', 'MYSQL_DATABASE', 'MYSQLDATABASE'], 'rice_grain_dryer');
-        $user = $this->env(['DB_USER', 'MYSQL_USER', 'MYSQLUSER'], 'root');
+        $name = $this->env(['DB_NAME', 'MYSQL_DATABASE', 'MYSQLDATABASE'], 'ethiodeploy');
+        $user = $this->env(['DB_USER', 'MYSQL_USER', 'MYSQLUSER'], 'ethiodeploy');
         $pass = $this->env(['DB_PASS', 'DB_PASSWORD', 'MYSQL_PASSWORD', 'MYSQLPASSWORD'], '');
 
         // Single URL such as mysql://user:pass@host:3306/dbname
